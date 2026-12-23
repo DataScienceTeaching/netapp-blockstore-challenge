@@ -1,0 +1,17 @@
+# Identical content is stored once; overwriting releases a block only when nothing else uses it.
+CONFIG 16 4
+WRITE 0 7
+WRITE 1 7
+WRITE 2 7
+WRITE 3 9
+STATS
+READ 0
+READ 1
+READ 3
+WRITE 1 9
+STATS
+READ 2
+READ 5
+WRITE 0 0
+STATS
+READ 0

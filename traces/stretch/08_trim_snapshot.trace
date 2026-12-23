@@ -1,0 +1,13 @@
+# TRIM interacts with snapshots: the snapshot still sees trimmed data.
+CONFIG 8 2
+WRITE 0 1
+WRITE 1 1
+SNAP s
+TRIM 0
+READ 0
+READ 0 s
+STATS
+DELSNAP s
+STATS
+TRIM 0
+TRIM 8

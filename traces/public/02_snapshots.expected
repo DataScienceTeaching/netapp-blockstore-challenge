@@ -1,0 +1,18 @@
+OK
+OK
+OK
+OK
+OK
+DATA e2e817f2310cf4d6
+DATA 20893db7c62f2955
+DATA 519b41fa6aa670cc
+ERR unwritten
+STATS logical=3 physical=4 dedup_ratio=1.00 snapshots=1 snapshot_only=1 hits=0 misses=3 hit_rate=0.0000
+OK
+OK
+OK
+ERR no_such_snapshot
+DATA 519b41fa6aa670cc
+STATS logical=3 physical=4 dedup_ratio=1.00 snapshots=1 snapshot_only=1 hits=1 misses=3 hit_rate=0.2500
+OK
+STATS logical=3 physical=3 dedup_ratio=1.00 snapshots=0 snapshot_only=0 hits=1 misses=3 hit_rate=0.2500

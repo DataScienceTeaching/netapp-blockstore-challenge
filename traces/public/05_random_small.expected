@@ -1,0 +1,401 @@
+ERR unwritten
+OK
+OK
+OK
+ERR unwritten
+OK
+ERR unwritten
+ERR unwritten
+OK
+ERR unwritten
+DATA 7abb3cd225a4d309
+OK
+OK
+OK
+OK
+DATA 20893db7c62f2955
+STATS logical=6 physical=6 dedup_ratio=1.20 snapshots=1 snapshot_only=1 hits=0 misses=2 hit_rate=0.0000
+ERR unwritten
+OK
+OK
+OK
+DATA 519b41fa6aa670cc
+OK
+OK
+DATA 94ad6b5b4922060b
+OK
+DATA 20893db7c62f2955
+OK
+DATA e218cb050e9903ac
+OK
+ERR unwritten
+ERR unwritten
+DATA 94ad6b5b4922060b
+ERR unwritten
+ERR unwritten
+OK
+OK
+DATA e2e817f2310cf4d6
+DATA 94ad6b5b4922060b
+ERR unwritten
+STATS logical=9 physical=7 dedup_ratio=1.29 snapshots=1 snapshot_only=0 hits=1 misses=8 hit_rate=0.1111
+OK
+OK
+DATA 20893db7c62f2955
+ERR unwritten
+OK
+ERR unwritten
+DATA 20893db7c62f2955
+DATA e2e817f2310cf4d6
+DATA 94ad6b5b4922060b
+ERR out_of_range
+DATA 20893db7c62f2955
+OK
+DATA e2e817f2310cf4d6
+OK
+STATS logical=10 physical=7 dedup_ratio=1.43 snapshots=0 snapshot_only=0 hits=7 misses=8 hit_rate=0.4667
+OK
+OK
+DATA 519b41fa6aa670cc
+OK
+OK
+OK
+DATA 7dbd020f4bc81888
+OK
+OK
+DATA 766bce0b65b72e67
+OK
+DATA 519b41fa6aa670cc
+OK
+OK
+DATA e2e817f2310cf4d6
+OK
+ERR unwritten
+DATA 20893db7c62f2955
+OK
+DATA 26bcfb74b430833e
+ERR unwritten
+ERR out_of_range
+DATA e2e817f2310cf4d6
+OK
+DATA 26bcfb74b430833e
+DATA 20893db7c62f2955
+DATA e62db24b4f005698
+DATA e2e817f2310cf4d6
+OK
+OK
+DATA e2e817f2310cf4d6
+OK
+DATA 519b41fa6aa670cc
+DATA 94ad6b5b4922060b
+ERR unwritten
+OK
+OK
+OK
+OK
+ERR unwritten
+STATS logical=13 physical=10 dedup_ratio=1.62 snapshots=2 snapshot_only=2 hits=17 misses=13 hit_rate=0.5667
+DATA e2e817f2310cf4d6
+DATA e2e817f2310cf4d6
+OK
+OK
+OK
+DATA 519b41fa6aa670cc
+DATA 20893db7c62f2955
+OK
+ERR out_of_range
+OK
+DATA 628b4622634c97d8
+OK
+OK
+OK
+OK
+DATA e2e817f2310cf4d6
+OK
+ERR no_such_snapshot
+ERR unwritten
+OK
+STATS logical=14 physical=9 dedup_ratio=1.56 snapshots=0 snapshot_only=0 hits=22 misses=14 hit_rate=0.6111
+STATS logical=14 physical=9 dedup_ratio=1.56 snapshots=0 snapshot_only=0 hits=22 misses=14 hit_rate=0.6111
+DATA 21c73502800fe64f
+OK
+DATA 20893db7c62f2955
+ERR no_such_snapshot
+DATA 20893db7c62f2955
+DATA 21c73502800fe64f
+DATA 20893db7c62f2955
+OK
+STATS logical=14 physical=11 dedup_ratio=1.27 snapshots=0 snapshot_only=0 hits=26 misses=15 hit_rate=0.6341
+DATA 21c73502800fe64f
+DATA 9ec3634b226dcd4f
+DATA 20893db7c62f2955
+OK
+STATS logical=14 physical=11 dedup_ratio=1.27 snapshots=0 snapshot_only=0 hits=28 misses=16 hit_rate=0.6364
+OK
+OK
+ERR unwritten
+DATA 21c73502800fe64f
+OK
+OK
+DATA e62db24b4f005698
+ERR unwritten
+OK
+STATS logical=14 physical=11 dedup_ratio=1.27 snapshots=0 snapshot_only=0 hits=29 misses=17 hit_rate=0.6304
+DATA 9ec3634b226dcd4f
+OK
+ERR no_such_snapshot
+OK
+OK
+DATA e2e817f2310cf4d6
+DATA 94ad6b5b4922060b
+OK
+DATA e2e817f2310cf4d6
+DATA e62db24b4f005698
+DATA d1f686c79993bbbd
+OK
+OK
+OK
+DATA 7dbd020f4bc81888
+OK
+OK
+DATA 6836b0fe20d40d90
+DATA e2e817f2310cf4d6
+OK
+DATA 20893db7c62f2955
+STATS logical=14 physical=14 dedup_ratio=1.40 snapshots=2 snapshot_only=4 hits=35 misses=21 hit_rate=0.6250
+OK
+OK
+DATA 20893db7c62f2955
+STATS logical=14 physical=14 dedup_ratio=1.56 snapshots=2 snapshot_only=5 hits=36 misses=21 hit_rate=0.6316
+OK
+ERR unwritten
+DATA 20893db7c62f2955
+DATA a6d126a531588596
+OK
+DATA 6836b0fe20d40d90
+OK
+OK
+DATA 20893db7c62f2955
+OK
+OK
+OK
+OK
+STATS logical=14 physical=14 dedup_ratio=1.75 snapshots=3 snapshot_only=6 hits=39 misses=22 hit_rate=0.6393
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+DATA 519b41fa6aa670cc
+OK
+DATA 519b41fa6aa670cc
+ERR no_such_snapshot
+OK
+OK
+DATA 20893db7c62f2955
+DATA 7dbd020f4bc81888
+OK
+DATA 21c73502800fe64f
+DATA 20893db7c62f2955
+DATA e218cb050e9903ac
+DATA 519b41fa6aa670cc
+OK
+STATS logical=16 physical=15 dedup_ratio=1.45 snapshots=3 snapshot_only=4 hits=47 misses=25 hit_rate=0.6528
+DATA 21c73502800fe64f
+DATA 21c73502800fe64f
+DATA 21c73502800fe64f
+OK
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+OK
+OK
+OK
+DATA 519b41fa6aa670cc
+STATS logical=17 physical=12 dedup_ratio=1.89 snapshots=2 snapshot_only=3 hits=53 misses=25 hit_rate=0.6795
+OK
+OK
+DATA 20893db7c62f2955
+ERR out_of_range
+OK
+DATA 26bcfb74b430833e
+DATA 650e15216d5f66d9
+OK
+DATA 7dbd020f4bc81888
+DATA 20893db7c62f2955
+OK
+OK
+OK
+ERR unwritten
+DATA 650e15216d5f66d9
+STATS logical=18 physical=13 dedup_ratio=1.80 snapshots=1 snapshot_only=3 hits=57 misses=27 hit_rate=0.6786
+OK
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+OK
+OK
+OK
+DATA e2e817f2310cf4d6
+OK
+OK
+OK
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+DATA b11b7ab9345bd021
+DATA 20893db7c62f2955
+OK
+DATA 26bcfb74b430833e
+OK
+DATA 7dbd020f4bc81888
+OK
+OK
+OK
+OK
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+OK
+OK
+DATA 6836b0fe20d40d90
+OK
+ERR out_of_range
+OK
+OK
+OK
+DATA 26bcfb74b430833e
+OK
+STATS logical=22 physical=15 dedup_ratio=1.83 snapshots=2 snapshot_only=3 hits=69 misses=28 hit_rate=0.7113
+OK
+DATA d1f686c79993bbbd
+DATA 26bcfb74b430833e
+OK
+DATA 26bcfb74b430833e
+OK
+DATA 6836b0fe20d40d90
+OK
+ERR unwritten
+DATA 20893db7c62f2955
+DATA 809bf6c5b36cdbfd
+OK
+OK
+DATA d1f686c79993bbbd
+OK
+ERR unwritten
+OK
+DATA d1f686c79993bbbd
+DATA e2e817f2310cf4d6
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+DATA 6836b0fe20d40d90
+DATA 6836b0fe20d40d90
+DATA 6836b0fe20d40d90
+OK
+OK
+OK
+OK
+OK
+OK
+DATA 20893db7c62f2955
+OK
+DATA 20893db7c62f2955
+OK
+OK
+OK
+DATA d1f686c79993bbbd
+OK
+ERR unwritten
+DATA 20893db7c62f2955
+OK
+DATA 20893db7c62f2955
+OK
+OK
+STATS logical=24 physical=16 dedup_ratio=1.85 snapshots=3 snapshot_only=3 hits=86 misses=30 hit_rate=0.7414
+OK
+OK
+DATA 20893db7c62f2955
+OK
+OK
+OK
+DATA b11b7ab9345bd021
+OK
+DATA 94ad6b5b4922060b
+DATA 628b4622634c97d8
+DATA 20893db7c62f2955
+ERR no_such_snapshot
+OK
+DATA 21c73502800fe64f
+OK
+OK
+DATA e62db24b4f005698
+OK
+DATA 20893db7c62f2955
+DATA 20893db7c62f2955
+OK
+ERR no_such_snapshot
+OK
+OK
+OK
+OK
+DATA 20893db7c62f2955
+OK
+OK
+OK
+OK
+DATA 38b41a8a9ba106e5
+DATA 38b41a8a9ba106e5
+DATA 20893db7c62f2955
+OK
+DATA 20893db7c62f2955
+OK
+DATA 20893db7c62f2955
+OK
+OK
+OK
+ERR unwritten
+OK
+DATA 628b4622634c97d8
+OK
+DATA 650e15216d5f66d9
+STATS logical=28 physical=16 dedup_ratio=2.33 snapshots=2 snapshot_only=4 hits=96 misses=37 hit_rate=0.7218
+OK
+STATS logical=28 physical=16 dedup_ratio=2.33 snapshots=2 snapshot_only=4 hits=96 misses=37 hit_rate=0.7218
+ERR unwritten
+OK
+DATA e2e817f2310cf4d6
+ERR exists
+DATA 650e15216d5f66d9
+OK
+DATA e218cb050e9903ac
+OK
+OK
+STATS logical=28 physical=17 dedup_ratio=2.00 snapshots=2 snapshot_only=3 hits=97 misses=39 hit_rate=0.7132
+STATS logical=28 physical=17 dedup_ratio=2.00 snapshots=2 snapshot_only=3 hits=97 misses=39 hit_rate=0.7132
+OK
+OK
+OK
+OK
+OK
+OK
+DATA 650e15216d5f66d9
+OK
+OK
+DATA 9ec3634b226dcd4f
+DATA 94ad6b5b4922060b
+OK
+OK
+STATS logical=28 physical=18 dedup_ratio=2.15 snapshots=4 snapshot_only=5 hits=98 misses=41 hit_rate=0.7050
+DATA 94ad6b5b4922060b
+STATS logical=28 physical=18 dedup_ratio=2.15 snapshots=4 snapshot_only=5 hits=99 misses=41 hit_rate=0.7071
+OK
+DATA 9ec3634b226dcd4f
+OK
+OK
+STATS logical=28 physical=19 dedup_ratio=2.00 snapshots=4 snapshot_only=5 hits=100 misses=41 hit_rate=0.7092
+DATA b11b7ab9345bd021
+OK
+DATA 20893db7c62f2955
+DATA 519b41fa6aa670cc
+DATA 519b41fa6aa670cc
+OK
+DATA e2e817f2310cf4d6
+OK
+OK
+OK
+DATA 6836b0fe20d40d90
+STATS logical=29 physical=20 dedup_ratio=1.93 snapshots=4 snapshot_only=5 hits=103 misses=44 hit_rate=0.7007

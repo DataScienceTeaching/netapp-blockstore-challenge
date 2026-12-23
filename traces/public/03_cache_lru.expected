@@ -1,0 +1,14 @@
+OK
+OK
+OK
+DATA 20893db7c62f2955
+DATA 519b41fa6aa670cc
+DATA 20893db7c62f2955
+DATA e2e817f2310cf4d6
+DATA 519b41fa6aa670cc
+DATA 20893db7c62f2955
+STATS logical=3 physical=3 dedup_ratio=1.00 snapshots=0 snapshot_only=0 hits=1 misses=5 hit_rate=0.1667
+OK
+DATA 766bce0b65b72e67
+DATA 766bce0b65b72e67
+STATS logical=3 physical=3 dedup_ratio=1.00 snapshots=0 snapshot_only=0 hits=2 misses=6 hit_rate=0.2500

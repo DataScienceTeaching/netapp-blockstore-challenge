@@ -1,0 +1,18 @@
+# Error handling. Commands before CONFIG, bad lbas, unknown and duplicate snapshots.
+STATS
+CONFIG 8 2
+CONFIG 8 2
+WRITE 8 1
+WRITE 7 1
+READ 8
+READ 3
+READ 7 nosuch
+SNAP a
+SNAP a
+DELSNAP b
+DELSNAP a
+DELSNAP a
+FLUSH
+WRITE 1
+WRITE x 1
+STATS
